@@ -31,8 +31,8 @@
 ## API Reference
 
 * [[API Reference]]
-* [[API Reference – Orders]]
-* [[API Reference – Events]]
+* [[API Reference → Orders]]
+* [[API Reference → Events]]
 * [[Error Handling]]
 
 ---
